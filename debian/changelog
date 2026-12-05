@@ -1,3 +1,9 @@
+timesanitycheck (3:10.7-1) unstable; urgency=medium
+
+  * New upstream version (local package).
+
+ -- Patrick Schleizer <adrelanos@whonix.org>  Fri, 04 Dec 2026 14:42:14 +0000
+
 timesanitycheck (3:10.6-1) unstable; urgency=medium
 
   * New upstream version (local package).
